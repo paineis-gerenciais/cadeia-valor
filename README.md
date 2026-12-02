@@ -10,8 +10,14 @@ dashboard-cadeia-valor/
 ├── config.js            # Suas credenciais do Firebase (você vai criar)
 ├── config.example.js    # Modelo do config.js
 ├── firestore.rules      # Regras de segurança do banco (cole no console do Firebase)
+├── logo-esquerda.png    # Logo da esquerda no cabeçalho e na impressão (Corpo de Bombeiros Militar de MT)
+├── logo-direita.png     # Logo da direita no cabeçalho e na impressão (Fundação Dom Cabral)
+├── favicon.svg          # Ícone dos Painéis Gerenciais na aba do navegador (do repositório padroes)
+├── favicon-32.png       # O mesmo ícone em PNG, para navegadores sem SVG
 └── .gitignore
 ```
+
+Para trocar as logos, basta substituir `logo-esquerda.png` e `logo-direita.png` por outros arquivos com os mesmos nomes. Não é preciso mexer no `index.html`. Se um dos arquivos faltar, o espaço da logo fica em branco e o painel continua funcionando.
 
 O `index.html` já está preparado para carregar `./config.js` antes do SDK do Firebase (veja a tag `<script src="./config.js">` perto do fim do arquivo). Sem esse arquivo, o dashboard funciona salvando só no navegador (localStorage); com ele, passa a salvar/ler do Firestore.
 
